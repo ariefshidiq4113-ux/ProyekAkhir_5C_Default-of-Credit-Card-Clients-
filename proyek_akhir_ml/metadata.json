@@ -1,0 +1,216 @@
+{
+  "nama_model": "Varian 2 — penyetelan k-NN",
+  "tanggal_dibuat": "2026-12-01",
+  "versi_sklearn": "1.9.1",
+  "kolom_input": [
+    "LIMIT_BAL",
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_1",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "fitur_numerik": [
+    "LIMIT_BAL",
+    "AGE",
+    "PAY_1",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "fitur_kategorik": [
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE"
+  ],
+  "nilai_kategorik": {
+    "SEX": [
+      "laki-laki",
+      "perempuan"
+    ],
+    "EDUCATION": [
+      "lainnya",
+      "pascasarjana",
+      "sarjana",
+      "sma"
+    ],
+    "MARRIAGE": [
+      "lainnya",
+      "lajang",
+      "menikah"
+    ]
+  },
+  "rentang_numerik": {
+    "LIMIT_BAL": [
+      10000.0,
+      760000.0
+    ],
+    "AGE": [
+      21.0,
+      74.0
+    ],
+    "PAY_1": [
+      -2.0,
+      8.0
+    ],
+    "PAY_2": [
+      -2.0,
+      7.0
+    ],
+    "PAY_3": [
+      -2.0,
+      8.0
+    ],
+    "PAY_4": [
+      -2.0,
+      7.0
+    ],
+    "PAY_5": [
+      -2.0,
+      7.0
+    ],
+    "PAY_6": [
+      -2.0,
+      7.0
+    ],
+    "BILL_AMT1": [
+      -165580.0,
+      626648.0
+    ],
+    "BILL_AMT2": [
+      -69777.0,
+      605943.0
+    ],
+    "BILL_AMT3": [
+      -61506.0,
+      855086.0
+    ],
+    "BILL_AMT4": [
+      -27490.0,
+      628699.0
+    ],
+    "BILL_AMT5": [
+      -61372.0,
+      547880.0
+    ],
+    "BILL_AMT6": [
+      -51443.0,
+      496915.0
+    ],
+    "PAY_AMT1": [
+      0.0,
+      873552.0
+    ],
+    "PAY_AMT2": [
+      0.0,
+      1215471.0
+    ],
+    "PAY_AMT3": [
+      0.0,
+      889043.0
+    ],
+    "PAY_AMT4": [
+      0.0,
+      621000.0
+    ],
+    "PAY_AMT5": [
+      0.0,
+      332000.0
+    ],
+    "PAY_AMT6": [
+      0.0,
+      308000.0
+    ]
+  },
+  "nilai_awal_numerik": {
+    "LIMIT_BAL": 140000.0,
+    "AGE": 34.0,
+    "PAY_1": 0.0,
+    "PAY_2": 0.0,
+    "PAY_3": 0.0,
+    "PAY_4": 0.0,
+    "PAY_5": 0.0,
+    "PAY_6": 0.0,
+    "BILL_AMT1": 22189.5,
+    "BILL_AMT2": 20932.0,
+    "BILL_AMT3": 20462.0,
+    "BILL_AMT4": 19170.5,
+    "BILL_AMT5": 18025.0,
+    "BILL_AMT6": 17013.5,
+    "PAY_AMT1": 2100.0,
+    "PAY_AMT2": 2019.0,
+    "PAY_AMT3": 1888.5,
+    "PAY_AMT4": 1500.0,
+    "PAY_AMT5": 1500.0,
+    "PAY_AMT6": 1500.0
+  },
+  "keterangan_kolom": {
+    "LIMIT_BAL": "Batas kredit (NT$), termasuk kredit tambahan keluarga",
+    "AGE": "Usia (tahun)",
+    "SEX": "Jenis kelamin",
+    "EDUCATION": "Pendidikan terakhir",
+    "MARRIAGE": "Status pernikahan",
+    "PAY_1": "Status pembayaran September 2005: -1 = tepat waktu, 1 sampai 9 = terlambat sekian bulan. Nilai -2 dan 0 ada di data tetapi tidak dijelaskan dokumentasi aslinya.",
+    "BILL_AMT1": "Jumlah tagihan September 2005 (NT$)",
+    "PAY_AMT1": "Jumlah yang dibayar September 2005 (NT$)",
+    "PAY_2": "Status pembayaran Agustus 2005: -1 = tepat waktu, 1 sampai 9 = terlambat sekian bulan. Nilai -2 dan 0 ada di data tetapi tidak dijelaskan dokumentasi aslinya.",
+    "BILL_AMT2": "Jumlah tagihan Agustus 2005 (NT$)",
+    "PAY_AMT2": "Jumlah yang dibayar Agustus 2005 (NT$)",
+    "PAY_3": "Status pembayaran Juli 2005: -1 = tepat waktu, 1 sampai 9 = terlambat sekian bulan. Nilai -2 dan 0 ada di data tetapi tidak dijelaskan dokumentasi aslinya.",
+    "BILL_AMT3": "Jumlah tagihan Juli 2005 (NT$)",
+    "PAY_AMT3": "Jumlah yang dibayar Juli 2005 (NT$)",
+    "PAY_4": "Status pembayaran Juni 2005: -1 = tepat waktu, 1 sampai 9 = terlambat sekian bulan. Nilai -2 dan 0 ada di data tetapi tidak dijelaskan dokumentasi aslinya.",
+    "BILL_AMT4": "Jumlah tagihan Juni 2005 (NT$)",
+    "PAY_AMT4": "Jumlah yang dibayar Juni 2005 (NT$)",
+    "PAY_5": "Status pembayaran Mei 2005: -1 = tepat waktu, 1 sampai 9 = terlambat sekian bulan. Nilai -2 dan 0 ada di data tetapi tidak dijelaskan dokumentasi aslinya.",
+    "BILL_AMT5": "Jumlah tagihan Mei 2005 (NT$)",
+    "PAY_AMT5": "Jumlah yang dibayar Mei 2005 (NT$)",
+    "PAY_6": "Status pembayaran April 2005: -1 = tepat waktu, 1 sampai 9 = terlambat sekian bulan. Nilai -2 dan 0 ada di data tetapi tidak dijelaskan dokumentasi aslinya.",
+    "BILL_AMT6": "Jumlah tagihan April 2005 (NT$)",
+    "PAY_AMT6": "Jumlah yang dibayar April 2005 (NT$)"
+  },
+  "kelas": [
+    "0",
+    "1"
+  ],
+  "label_kelas": {
+    "0": "Tidak gagal bayar bulan depan",
+    "1": "Gagal bayar bulan depan"
+  },
+  "metrik_uji": {
+    "accuracy": 0.8119,
+    "macro_f1": 0.6528,
+    "recall_gagal_bayar": 0.3051
+  }
+}
