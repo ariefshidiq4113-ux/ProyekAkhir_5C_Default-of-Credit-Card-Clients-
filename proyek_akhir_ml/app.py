@@ -8,6 +8,7 @@ Menjalankan di komputer sendiri:  streamlit run app.py
 
 import json
 import re
+from pathlib import Path
 
 import joblib
 import pandas as pd
@@ -15,12 +16,14 @@ import streamlit as st
 
 st.set_page_config(page_title='Prediksi Gagal Bayar Kartu Kredit', layout='centered')
 
+APP_DIR = Path(__file__).resolve().parent
+
 
 @st.cache_resource
 def muat_artefak():
     """Dimuat satu kali saja selama aplikasi hidup, bukan setiap interaksi."""
-    model = joblib.load('model_terpilih.joblib')
-    with open('metadata.json', encoding='utf-8') as f:
+    model = joblib.load(APP_DIR / 'model_terpilih.joblib')
+    with (APP_DIR / 'metadata.json').open(encoding='utf-8') as f:
         meta = json.load(f)
     return model, meta
 
